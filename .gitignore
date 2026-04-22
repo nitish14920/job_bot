@@ -1,6 +1,5 @@
-config.py
+.env
 applied_jobs.json
 *.log
 __pycache__/
 *.pyc
-.env
